@@ -12,7 +12,7 @@ const resultSubscribers = new Set();
 const closeSubscribers = new Set();
 
 const getLicenseKey = () => {
-  return process.env.REACT_APP_BARKODER_LICENSE_KEY ?? '';
+  return import.meta.env.VITE_BARKODER_LICENSE_KEY ?? '';
 };
 
 const ensureListeners = async () => {
